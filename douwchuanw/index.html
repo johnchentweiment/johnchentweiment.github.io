@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆w传w媒wwww_豆w传w媒wwww自媒体孵化_内容分发与流量运营服务</title>
+<meta name="description" content="豆w传w媒wwww是豆w传w媒wwww品牌官网，提供自媒体账号孵化、内容分发、短视频运营、多平台矩阵与流量变现方案，覆盖品牌官方号托管与创作者支持。">
+<meta name="keywords" content="豆w传w媒wwww,豆w传w媒wwww自媒体孵化,内容分发,流量运营,短视频运营">
+<meta name="author" content="豆w传w媒wwww">
+<meta name="theme-color" content="#1b3b6f">
+<link rel="canonical" href="https://www.dou-chuanmei.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="豆w传w媒wwww_豆w传w媒wwww自媒体孵化_内容分发与流量运营服务">
+<meta property="og:description" content="豆w传w媒wwww品牌官网，提供自媒体账号孵化、内容分发、短视频运营、多平台矩阵与流量变现方案。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://www.dou-chuanmei.example/">
+<style>
+:root{
+  --brand:#1b3b6f;
+  --brand-2:#2f6fb0;
+  --brand-3:#4f9cd8;
+  --accent:#d9682f;
+  --accent-2:#f2a15c;
+  --ink:#1a2230;
+  --ink-2:#3b4658;
+  --muted:#6b7688;
+  --line:#e2e7ef;
+  --bg:#f4f7fb;
+  --bg-soft:#eaf0f8;
+  --white:#ffffff;
+  --radius:16px;
+  --radius-sm:10px;
+  --shadow:0 8px 28px rgba(27,59,111,.10);
+  --shadow-lg:0 18px 48px rgba(27,59,111,.18);
+  --maxw:1180px;
+  --ff:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--ff);color:var(--ink);background:var(--bg);
+  line-height:1.75;font-size:16px;letter-spacing:.01em;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:999;
+}
+.skip:focus{left:0}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-3) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,111,176,.35);
+}
+.logo span{overflow:hidden;text-overflow:ellipsis}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .62rem;color:var(--brand);
+}
+.nav-toggle svg{width:22px;height:22px;display:block}
+.main-nav ul{display:flex;gap:.2rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  display:inline-block;padding:.55rem 1.05rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--accent),#e08340);color:#fff;
+  font-weight:700;font-size:.92rem;box-shadow:0 6px 18px rgba(217,104,47,.32);
+  transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,104,47,.4);text-decoration:none}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.1rem}
+  .main-nav a{padding:.72rem .8rem;border-radius:10px}
+  .header-cta{display:none}
+}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1000px 520px at 12% -10%,rgba(79,156,216,.55),transparent 60%),
+    radial-gradient(760px 460px at 92% 8%,rgba(217,104,47,.45),transparent 62%),
+    linear-gradient(160deg,#122c53 0%,#1b3b6f 48%,#22497f 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.4rem,3vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  letter-spacing:.06em;margin-bottom:1rem;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 4px rgba(242,161,92,.28)}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{
+  color:rgba(255,255,255,.86);font-size:clamp(.98rem,1.4vw,1.06rem);
+  max-width:52ch;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e08340);color:#fff;box-shadow:0 10px 26px rgba(217,104,47,.38)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.2rem;max-width:560px;
+}
+.hero-stats dt{font-size:.8rem;color:rgba(255,255,255,.72);margin:0}
+.hero-stats dd{margin:.1rem 0 0;font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:800;color:#fff}
+.hero-stats dd small{font-size:.72rem;font-weight:600;color:rgba(255,255,255,.7);margin-left:.15rem}
+
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.34);
+  border:1px solid rgba(255,255,255,.22);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1rem;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow-lg);
+  display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:700;
+  max-width:80%;
+}
+.hero-badge .pill{
+  background:var(--bg-soft);color:var(--brand);border-radius:9px;
+  padding:.3rem .55rem;font-size:.76rem;
+}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual img{aspect-ratio:16/10}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+}
+@media (max-width:520px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-badge{position:static;margin-top:.9rem;max-width:100%}
+}
+
+/* ============ Section base ============ */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin:0 0 .7rem;
+  color:var(--brand);font-weight:800;
+}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:var(--white)}
+
+/* ============ Cards grid ============ */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:0 4px 16px rgba(27,59,111,.06);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--bg-soft),#dbe8f7);
+  color:var(--brand);font-weight:800;font-size:1rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;line-height:1.72}
+.card .tag{
+  display:inline-block;margin-top:.9rem;font-size:.76rem;font-weight:700;
+  color:var(--accent);background:#fdf0e7;border-radius:8px;padding:.2rem .6rem;
+}
+@media (max-width:820px){
+  .grid-3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+}
+
+/* ============ Filter / search ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:.34rem .5rem .34rem .9rem;
+  min-width:min(100%,270px);
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.92rem;color:var(--ink);
+  width:100%;padding:.34rem 0;outline:none;
+}
+.search-box .clear{
+  border:0;background:var(--bg-soft);color:var(--muted);border-radius:999px;
+  width:26px;height:26px;font-size:.9rem;line-height:1;display:none;
+}
+.search-box .clear.show{display:grid;place-items:center}
+.result-note{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem}
+.result-note strong{color:var(--brand)}
+.empty{
+  display:none;text-align:center;padding:2rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:var(--bg);
+}
+.empty.show{display:block}
+
+/* ============ Case cards with media ============ */
+.case-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+  box-shadow:0 4px 16px rgba(27,59,111,.06);
+}
+.case-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.case-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.case-body h3{margin:0;font-size:1.04rem;color:var(--brand)}
+.case-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.case-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem}
+.case-meta span{
+  font-size:.75rem;font-weight:700;color:var(--brand);background:var(--bg-soft);
+  border-radius:8px;padding:.18rem .55rem;
+}
+.case-actions{
+  display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.9rem;
+  border-top:1px dashed var(--line);flex-wrap:wrap;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;font-weight:700;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .72rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand);background:#fff}
+.act.liked{background:#fdf0f2;border-color:#f0b3bf;color:#c9455e}
+.act.saved{background:#eef6ff;border-color:#a9cdf0;color:var(--brand-2)}
+.act .num{font-variant-numeric:tabular-nums}
+
+/* ============ Timeline ============ */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.4rem}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-3),rgba(79,156,216,.15));
+}
+.tl-item{position:relative;padding:0 0 1.5rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.32rem;top:.42rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.tl-item .when{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.tl-item p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* ============ Quotes ============ */
+.quote-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.quote{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.35rem 1.25rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.quote::before{
+  content:"”";position:absolute;top:.1rem;right:1rem;font-size:3.4rem;line-height:1;
+  color:var(--bg-soft);font-family:Georgia,serif;
+}
+.quote p{margin:0 0 .9rem;font-size:.94rem;color:var(--ink-2)}
+.quote footer{display:flex;align-items:center;gap:.65rem;font-size:.85rem}
+.quote .avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;object-fit:cover;
+  border:2px solid var(--bg-soft);
+}
+.quote b{display:block;color:var(--brand);font-size:.92rem}
+.quote small{color:var(--muted)}
+@media (max-width:820px){.quote-grid{grid-template-columns:1fr}}
+
+/* ============ FAQ ============ */
+.faq{max-width:900px}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius-sm);
+  margin-bottom:.75rem;overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:var(--brand-3)}
+.faq-item.open{box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;font:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .sign{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--bg-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:1rem;line-height:1;
+  transition:transform .25s,background .25s,color .25s;
+}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;font-size:.93rem;color:var(--ink-2)}
+
+/* ============ CTA band ============ */
+.cta-band{
+  background:linear-gradient(150deg,#16365f,#1b3b6f 55%,#27528c);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;
+  border-radius:50%;background:radial-gradient(circle,rgba(242,161,92,.45),transparent 70%);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:.95rem}
+.cta-form{position:relative;z-index:1;display:flex;flex-direction:column;gap:.6rem}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:12px;padding:.75rem .95rem;font:inherit;font-size:.94rem;
+  outline:none;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.65)}
+.cta-form input:focus{border-color:var(--accent-2);background:rgba(255,255,255,.18)}
+.cta-form button{
+  border:0;border-radius:12px;padding:.8rem 1rem;font-weight:800;font-size:.96rem;
+  background:linear-gradient(135deg,var(--accent),#e58f4d);color:#fff;
+  transition:transform .2s,box-shadow .2s;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,104,47,.42)}
+.form-msg{font-size:.84rem;color:var(--accent-2);min-height:1.2em}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr}}
+
+/* ============ Footer ============ */
+.site-footer{
+  background:#122c53;color:rgba(255,255,255,.78);
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3rem);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.03em}
+.site-footer p{margin:0 0 .8rem;font-size:.9rem;line-height:1.78}
+.site-footer ul li{margin-bottom:.45rem}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent-2);text-decoration:none}
+.footer-logo{
+  display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;
+  font-size:1.05rem;margin-bottom:.8rem;
+}
+.footer-logo .mark{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-3),var(--accent));font-size:.78rem;
+}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:rgba(255,255,255,.6);
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ============ Toast & Back-to-top ============ */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:rgba(18,44,83,.96);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop svg{width:20px;height:20px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">豆</span>
+      <span>豆w传w媒wwww</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#cases">标杆案例</a></li>
+        <li><a href="#process">孵化流程</a></li>
+        <li><a href="#voices">创作者说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约品牌诊断</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>豆w传w媒wwww · 内容增长运营平台</span>
+        <h1>豆w传w媒wwww：把好内容，<em>送到它该被看见的地方</em></h1>
+        <p class="lead">
+          豆w传w媒wwww聚焦自媒体账号孵化、内容分发与流量运营，为品牌官方号与个人创作者提供从定位策划、短视频脚本，到多平台矩阵分发、数据复盘与商业变现的一站式支持。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">了解核心服务</a>
+          <a class="btn btn-ghost" href="#cases">查看运营案例</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>在管内容账号</dt><dd>1,260<small>+</small></dd></div>
+          <div><dt>合作分发平台</dt><dd>18<small>个</small></dd></div>
+          <div><dt>内容平均完播提升</dt><dd>46<small>%</small></dd></div>
+        </dl>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1100&q=70"
+             alt="豆w传w媒wwww运营团队围坐讨论内容分发与短视频选题方案" width="1100" height="825" loading="eager">
+        <div class="hero-badge">
+          <span class="pill">本周</span>
+          <span>新增 27 条选题通过内容评审</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Services</span>
+        <h2>豆w传w媒wwww的六大内容运营能力</h2>
+        <p>从账号冷启动到规模化增长，我们把内容生产、分发渠道和转化链路拆成可执行、可验证的模块，让每一步都有数据可循。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>账号定位与孵化</h3>
+          <p>结合行业属性与目标人群，梳理账号人设、内容主线与视觉语言，输出可落地的账号成长路线图，帮助新号在三十天内跑通内容节奏。</p>
+          <span class="tag">冷启动</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>短视频内容生产</h3>
+          <p>选题库、脚本、分镜到拍摄剪辑的完整流程，强调前三秒抓取与前十五秒留存，让内容在碎片化浏览中仍具备清晰的信息层级。</p>
+          <span class="tag">脚本与剪辑</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>多平台矩阵分发</h3>
+          <p>根据各平台推荐机制差异，对同一主题做适配改写与封面优化，通过差异化分发让内容触达更广，避免重复搬运导致的流量衰减。</p>
+          <span class="tag">矩阵运营</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>流量投放与放大</h3>
+          <p>以自然流表现为基础，针对优质内容追加精准加热，配合人群包与时段策略，让被验证过的好内容获得更稳定的曝光曲线。</p>
+          <span class="tag">投放优化</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>数据复盘与迭代</h3>
+          <p>按周产出完播率、互动率、转粉效率等核心指标看板，定位内容短板，形成"选题—生产—分发—复盘"的闭环优化机制。</p>
+          <span class="tag">数据看板</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>商业变现路径设计</h3>
+          <p>围绕账号粉丝画像设计内容电商、品牌合作与知识付费等变现方式，兼顾内容调性与商业转化，避免透支账号长期价值。</p>
+          <span class="tag">变现规划</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases with filter -->
+  <section id="cases" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Work</span>
+        <h2>豆w传w媒wwww的运营案例与实践</h2>
+        <p>以下为部分公开可展示的项目样例，可按行业筛选或直接检索关键词，快速定位与自身场景接近的策略参考。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="按行业筛选案例">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="brand" aria-pressed="false">品牌官方号</button>
+          <button class="chip" data-cat="creator" aria-pressed="false">个人创作者</button>
+          <button class="chip" data-cat="local" aria-pressed="false">本地生活</button>
+          <button class="chip" data-cat="edu" aria-pressed="false">知识付费</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词，如 短视频" aria-label="搜索案例">
+          <button class="clear" id="caseClear" aria-label="清空搜索">×</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 <strong id="countNum">6</strong> 个项目</p>
+
+      <div class="grid-3" id="caseGrid">
+        <article class="case-card" data-cat="brand" data-key="制造业 品牌官方号 短视频 冷启动">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70"
+               alt="制造业品牌官方号短视频内容排期与团队协作场景" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>制造业品牌官方号冷启动</h3>
+            <p>以产线实拍与工艺细节为内容核心，三个月内建立稳定的工业美学内容标签，账号主页访问提升明显。</p>
+            <div class="case-meta"><span>品牌官方号</span><span>内容主视觉</span></div>
+            <div class="case-actions">
+              <button class="act like" data-like="0" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="act save" data-save="0" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-title="制造业品牌官方号冷启动">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="creator" data-key="个人创作者 账号人设 剪辑 涨粉">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70"
+               alt="个人创作者在桌前进行短视频剪辑与文案撰写" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>知识类创作者人设定型</h3>
+            <p>重构内容主线与表达节奏，统一封面版式与开场句，让系列内容形成可积累的辨识度，平均完播显著提升。</p>
+            <div class="case-meta"><span>个人创作者</span><span>人设梳理</span></div>
+            <div class="case-actions">
+              <button class="act like" data-like="0" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="act save" data-save="0" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-title="知识类创作者人设定型">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="local" data-key="本地生活 餐饮 门店 短视频 探店">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70"
+               alt="本地生活餐饮门店的短视频拍摄与探店内容策划" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>本地餐饮门店内容种草</h3>
+            <p>围绕招牌菜与门店氛围设计短视频选题，配合同城投放与达人协同分发，到店核销表现保持稳定增长。</p>
+            <div class="case-meta"><span>本地生活</span><span>同城分发</span></div>
+            <div class="case-actions">
+              <button class="act like" data-like="0" aria-pressed="false">♥ <span class="num">143</span></button>
+              <button class="act save" data-save="0" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-title="本地餐饮门店内容种草">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="edu" data-key="知识付费 课程 转化 私域 内容">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+               alt="知识付费课程团队进行内容分发与转化路径复盘" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>课程品牌内容转化链路</h3>
+            <p>用干货长图文与系列短视频搭建认知阶梯，把高频内容话题自然引向体验课入口，整体转化路径更清晰。</p>
+            <div class="case-meta"><span>知识付费</span><span>转化链路</span></div>
+            <div class="case-actions">
+              <button class="act like" data-like="0" aria-pressed="false">♥ <span class="num">87</span></button>
+              <button class="act save" data-save="0" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-title="课程品牌内容转化链路">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="brand" data-key="消费品牌 矩阵 分发 多平台">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70"
+               alt="消费品牌多平台内容矩阵的数据分布与分发效果展示" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>消费品牌多平台矩阵</h3>
+            <p>以一套核心素材衍生多种版本，按平台调性差异适配时长与文案节奏，内容复用效率与覆盖人群同步提升。</p>
+            <div class="case-meta"><span>品牌官方号</span><span>矩阵分发</span></div>
+            <div class="case-actions">
+              <button class="act like" data-like="0" aria-pressed="false">♥ <span class="num">112</span></button>
+              <button class="act save" data-save="0" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-title="消费品牌多平台矩阵">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-cat="creator" data-key="生活方式 博主 短视频 粉丝 变现">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=70"
+               alt="生活方式博主在自然光场景中拍摄短视频素材" width="900" height="563" loading="lazy">
+          <div class="case-body">
+            <h3>生活方式博主变现设计</h3>
+            <p>在不破坏内容质感的前提下引入品牌合作与内容电商，让变现节奏与账号成长阶段相匹配，粉丝留存稳定。</p>
+            <div class="case-meta"><span>个人创作者</span><span>变现规划</span></div>
+            <div class="case-actions">
+              <button class="act like" data-like="0" aria-pressed="false">♥ <span class="num">105</span></button>
+              <button class="act save" data-save="0" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-title="生活方式博主变现设计">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的案例，试试更换筛选条件或清空搜索词。</p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How We Work</span>
+        <h2>豆w传w媒wwww的四阶段运营流程</h2>
+        <p>每一步都产出明确的交付物，让合作方随时知道内容进展与阶段目标，而不是只看到模糊的承诺。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="when">阶段一 · 诊断</span>
+            <h3>账号体检与目标对齐</h3>
+            <p>盘点历史内容表现、粉丝结构与竞品动向，确认季度目标与内容边界，形成一份可执行的基础策略文档。</p>
+          </div>
+          <div class="tl-item">
+            <span class="when">阶段二 · 策划</span>
+            <h3>选题库与人设定型</h3>
+            <p>建立可持续更新的选题池，确定统一的开场句式、封面模板与节奏参数，让内容在批量生产中不丢失风格。</p>
+          </div>
+          <div class="tl-item">
+            <span class="when">阶段三 · 生产</span>
+            <h3>批量制作与分发排期</h3>
+            <p>按周排布拍摄与剪辑流程，同步准备多平台适配版本，确保发布节奏稳定，减少临时赶工对质量的影响。</p>
+          </div>
+          <div class="tl-item">
+            <span class="when">阶段四 · 复盘</span>
+            <h3>指标归因与策略迭代</h3>
+            <p>以完播、互动、转粉等数据反推内容问题，及时调整选题结构与表达方式，把有效经验沉淀为团队方法。</p>
+          </div>
+        </div>
+        <div class="grid-2" style="align-content:start">
+          <article class="card">
+            <div class="ico" aria-hidden="true">A</div>
+            <h3>每周内容例会</h3>
+            <p>固定复盘节点，对照数据看板讨论爆款与失败选题，快速锁定下周的重点方向。</p>
+          </article>
+          <article class="card">
+            <div class="ico" aria-hidden="true">B</div>
+            <h3>素材资产库</h3>
+            <p>沉淀可复用的素材、字幕与封面模板，降低重复劳动，让新内容产出更从容。</p>
+          </article>
+          <article class="card">
+            <div class="ico" aria-hidden="true">C</div>
+            <h3>风险与合规校验</h3>
+            <p>发布前对文案表述与画面内容做基础核查，减少因违规导致的限流与账号风险。</p>
+          </article>
+          <article class="card">
+            <div class="ico" aria-hidden="true">D</div>
+            <h3>阶段成果报告</h3>
+            <p>每月输出一份结构化报告，说明投入产出与后续建议，便于内部对齐预期。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Creator Voices</span>
+        <h2>合作方眼中的豆w传w媒wwww</h2>
+        <p>真实的反馈往往比数据更能说明问题。以下是来自品牌主理人与创作者的使用感受。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>过去我们缺的不是素材，而是判断。豆w传w媒wwww把选题讨论和数据分析放在同一张桌子上，内容方向一下子就清楚了。</p>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="消费品牌内容负责人沈女士头像" width="120" height="120" loading="lazy">
+            <div><b>沈女士</b><small>消费品牌内容负责人</small></div>
+          </footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>作为个人创作者，我最怕内容越做越散。经过账号人设梳理之后，粉丝反馈明显集中了，评论区的讨论也更有质量。</p>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="知识类创作者阿哲头像" width="120" height="120" loading="lazy">
+            <div><b>阿哲</b><small>知识类短视频创作者</small></div>
+          </footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>矩阵分发之前，我们一条内容只发一个平台。适配改写之后，同一条内容在不同平台都能找到合适的呈现方式。</p>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&q=70" alt="连锁餐饮品牌运营经理周先生头像" width="120" height="120" loading="lazy">
+            <div><b>周先生</b><small>连锁餐饮品牌运营经理</small></div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于豆w传w媒wwww的常见问题</h2>
+        <p>点击问题即可展开答案，如果没有覆盖到你的疑问，欢迎通过页面底部表单与我们联系。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆w传w媒wwww适合什么阶段的账号？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>既适合尚未起步、需要从零确定人设与内容主线的全新账号，也适合已有一定粉丝但增长停滞、需要重构内容结构的成熟账号。我们会先做诊断再决定投入重点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容分发会覆盖哪些平台？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>覆盖主流短视频、图文与社区类内容平台共十余个，具体组合会依据行业属性与目标人群活跃度来确定，而不是盲目全平台铺开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作周期一般多长？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常以季度为单位推进，前两到四周完成诊断与策划，随后进入稳定生产与分发阶段。内容运营存在积累效应，建议至少观察一个完整周期再做判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否需要品牌方提供大量素材？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。我们会协助建立素材采集清单，拍摄与剪辑由团队完成。品牌方只需在关键节点确认方向与提供必要的产品信息即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何衡量合作效果？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会结合完播率、互动率、转粉效率以及实际的线索或订单表现共同评估，避免只看单一曝光数字。每月会提供一份结构化复盘报告。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>预约一次品牌内容诊断</h2>
+          <p>留下联系方式，豆w传w媒wwww顾问会在一个工作日内与你沟通账号现状、内容目标与可行的切入点。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="text" id="ctaName" name="name" placeholder="您的称呼（如 张先生）" autocomplete="name" required>
+          <input type="tel" id="ctaPhone" name="phone" placeholder="联系电话或邮箱" autocomplete="tel" required>
+          <button type="submit">提交预约</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true">豆</span><span>豆w传w媒wwww</span></div>
+        <p>豆w传w媒wwww专注内容分发与账号孵化，帮助品牌与创作者建立可持续的内容增长体系，让每一次发布都更有方向。</p>
+      </div>
+      <div>
+        <h3>核心服务</h3>
+        <ul>
+          <li><a href="#services">账号定位与孵化</a></li>
+          <li><a href="#services">短视频内容生产</a></li>
+          <li><a href="#services">多平台矩阵分发</a></li>
+          <li><a href="#services">商业变现路径设计</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#cases">运营案例</a></li>
+          <li><a href="#process">孵化流程</a></li>
+          <li><a href="#voices">创作者说</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#contact">预约品牌诊断</a></li>
+          <li><a href="#contact">内容合作咨询</a></li>
+          <li><a href="#faq">合作说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆w传w媒wwww 内容运营平台</span>
+      <span>内容分发 · 短视频运营 · 账号孵化</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.dou-chuanmei.example/#website",
+      "url":"https://www.dou-chuanmei.example/",
+      "name":"豆w传w媒wwww",
+      "inLanguage":"zh-CN",
+      "description":"豆w传w媒wwww品牌官网，提供自媒体账号孵化、内容分发、短视频运营与多平台矩阵服务。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.dou-chuanmei.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.dou-chuanmei.example/#organization",
+      "name":"豆w传w媒wwww",
+      "url":"https://www.dou-chuanmei.example/",
+      "description":"豆w传w媒wwww专注内容分发与账号孵化，为品牌官方号与个人创作者提供一站式内容运营支持。",
+      "areaServed":"CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  window.addEventListener('resize', setActive);
+
+  /* ---------- Case filter ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.case-card'));
+  var searchInput = document.getElementById('caseSearch');
+  var clearBtn = document.getElementById('caseClear');
+  var emptyState = document.getElementById('emptyState');
+  var countNum = document.getElementById('countNum');
+  var note = document.getElementById('resultNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || card.dataset.cat === activeCat;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNum.textContent = visible;
+    emptyState.classList.toggle('show', visible === 0);
+    clearBtn.classList.toggle('show', !!q);
+    note.innerHTML = q
+      ? '搜索“<strong>' + q.replace(/[<>&]/g,'') + '</strong>”共匹配 <strong>' + visible + '</strong> 个项目'
+      : '当前显示 <strong>' + visible + '</strong> 个项目';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* ---------- Like / Save / Copy ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var url = location.href.split('#')[0] + '#cases';
+      var done = function(){ toast('案例链接已复制：' + copyBtn.dataset.title); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta); done();
+      }
+      return;
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- CTA form ---------- */
+  var form = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('ctaName').value.trim();
+    var contact = document.getElementById('ctaPhone').value.trim();
+    if(name.length < 2){
+      formMsg.textContent = '请填写您的称呼，至少 2 个字。';
+      return;
+    }
+    if(contact.length < 5){
+      formMsg.textContent = '请填写有效的联系电话或邮箱。';
+      return;
+    }
+    formMsg.textContent = '提交成功，顾问将尽快与您联系。';
+    toast('预约信息已提交，感谢关注豆w传w媒wwww');
+    form.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+  setActive();
+})();
+</script>
+</body>
+</html>
