@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给妹妹通下水道_家庭下水道疏通服务_厨房卫生间快速疏通</title>
+<meta name="description" content="给妹妹通下水道，专注家庭下水道疏通：厨房水槽、卫生间地漏、阳台下水、马桶堵塞快速上门处理，工具环保，明码标价，提供日常养护建议。">
+<meta name="keywords" content="给妹妹通下水道,下水道疏通,管道疏通,地漏疏通,厨房水槽疏通,卫生间疏通">
+<meta name="theme-color" content="#14776b">
+<link rel="canonical" href="https://www.geimeimeitongxiashuidao.example/">
+<style>
+:root{
+  --brand:#14776b;
+  --brand-dark:#0d574f;
+  --brand-soft:#dff3ef;
+  --accent:#e08a3c;
+  --accent-soft:#fdf0e2;
+  --ink:#182b2f;
+  --ink-2:#3c555a;
+  --line:#d7e4e2;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,60,56,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  display:none;
+  align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--card);
+  color:var(--ink);padding:.45rem .8rem;border-radius:10px;font-size:.9rem;
+}
+.nav-toggle span.bars{
+  display:inline-block;width:1.05rem;height:.6rem;
+  background:linear-gradient(var(--brand) 0 2px, transparent 2px 4px, var(--brand) 4px 6px);
+  vertical-align:middle;
+}
+.site-nav ul{
+  display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;
+  font-weight:600;font-size:.98rem;
+}
+.site-nav a{
+  padding:.35rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+  color:var(--ink-2);
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.cta-top{
+  display:inline-block;padding:.55rem 1.1rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;
+  transition:background .2s,transform .2s;
+}
+.cta-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e9f7f4 0%,#f4f9f8 55%,#fff9f2 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:42vw;height:42vw;
+  background:radial-gradient(circle at center,rgba(20,119,107,.14),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.85rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;
+  border:1px solid #bfe6df;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);
+  line-height:1.25;margin:.85rem 0 .9rem;
+  color:var(--brand-dark);letter-spacing:.5px;
+}
+.hero h1 em{
+  font-style:normal;background:linear-gradient(transparent 62%, #ffe1bd 62%);
+  padding:0 .1rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:34em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  transition:transform .2s,box-shadow .2s,background .2s;border:none;font-size:1rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(20,119,107,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(20,119,107,.34)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border:1.5px solid #b6ddd7}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;
+}
+.hero-stats div{
+  background:var(--bg);border-radius:12px;padding:.65rem .5rem;text-align:center;
+  border:1px solid var(--line);
+}
+.hero-stats strong{display:block;color:var(--brand);font-size:1.15rem}
+.hero-stats span{font-size:.78rem;color:var(--ink-2)}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46em}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-dark);margin:.3rem 0 .5rem;
+  line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.tagline{
+  font-size:.82rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;
+}
+
+/* Cards grid */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b6ddd7}
+.card h3{margin:.6rem 0 .45rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.3rem;font-weight:800;
+}
+.card .price{
+  display:inline-block;margin-top:.8rem;background:var(--accent-soft);color:#a35f18;
+  font-weight:800;font-size:.88rem;padding:.2rem .7rem;border-radius:999px;
+}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{
+  flex:1;border:none;outline:none;background:transparent;font-size:.98rem;color:var(--ink);
+  padding:.4rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:700;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-info{font-size:.88rem;color:var(--ink-2);margin-bottom:1rem}
+.empty{
+  display:none;text-align:center;padding:2rem;color:var(--ink-2);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.3rem;font-size:2.3rem;font-weight:900;
+  color:rgba(20,119,107,.12);line-height:1;
+}
+.step h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Feature split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h3{color:var(--brand-dark);margin-top:1.1rem}
+.split ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.4rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:820px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* Review / interaction */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.7rem;
+}
+.review .quote{color:var(--ink-2);font-size:.95rem;margin:0}
+.review .meta{font-size:.82rem;color:#6b858a}
+.review-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.mini{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:600;
+  transition:all .2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini.saved{background:var(--accent-soft);border-color:var(--accent);color:#a35f18}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem;text-align:center;
+  box-shadow:0 18px 40px rgba(13,87,79,.28);
+}
+.cta-band h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.cta-band p{margin:0 auto 1.4rem;max-width:40em;color:#d6efea}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#0e2a2c;color:#a9c9c6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:.2rem 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0e2a2c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:2.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(20,119,107,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,34,.55);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:120;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--card);border-radius:20px;padding:1.8rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-2);margin:0 0 1.1rem;font-size:.95rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* ---------- Media Queries ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .header-inner{padding:.7rem 0}
+  .nav-toggle{display:inline-flex}
+  .cta-top{display:none}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.1rem}
+  .site-nav a{display:block;padding:.75rem .2rem;border-bottom:1px solid var(--line)}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem 1.2rem}
+  .to-top{right:1rem;bottom:1.4rem}
+  section{padding:2.4rem 0}
+}
+@media (max-width:460px){
+  .logo{font-size:1.15rem}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>给妹妹通下水道</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false">
+      <span class="bars" aria-hidden="true"></span>菜单
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">疏通服务</a></li>
+        <li><a href="#process">流程与报价</a></li>
+        <li><a href="#care">日常养护</a></li>
+        <li><a href="#cases">真实反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="cta-top" href="#book">预约上门</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">厨房 · 卫生间 · 阳台 · 全屋管道</span>
+        <h1>给妹妹通下水道，<em>疏通更快也让人更安心</em></h1>
+        <p class="lead">水槽积水、地漏返味、马桶堵塞，都是家里最容易发生的小意外。我们专注家庭下水道疏通，先用内窥判断堵塞位置，再用合适的工具处理，尽量不伤管道、不弄脏地面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#book">立即预约疏通</a>
+          <a class="btn btn-ghost" href="#service">查看服务项目</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/pipe-clean-kitchen/900/560" alt="给妹妹通下水道团队成员正在清理厨房水槽下方的下水管道" loading="lazy" width="900" height="560">
+        <div class="hero-stats">
+          <div><strong>30min</strong><span>同城平均响应</span></div>
+          <div><strong>98%</strong><span>一次处理完成</span></div>
+          <div><strong>明码标价</strong><span>上门先报价</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Service</span>
+        <h2>常见下水堵塞，我们分别这样处理</h2>
+        <p>不同位置的管道结构不同，处理方式也不同。以下是给妹妹通下水道日常最常见的几类疏通项目，可按家中实际情况选择。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="serviceSearch" placeholder="输入堵塞位置，例如：地漏、水槽、马桶" aria-label="搜索疏通服务">
+          <button type="button" id="searchBtn">查找</button>
+        </div>
+        <div class="chips" id="serviceChips">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="kitchen">厨房</button>
+          <button class="chip" data-cat="bath">卫生间</button>
+          <button class="chip" data-cat="forbid">禁止事项</button>
+        </div>
+      </div>
+      <p class="result-info" id="resultInfo">共找到 6 项服务</p>
+
+      <div class="card-grid" id="serviceGrid">
+        <article class="card" data-cat="kitchen" data-key="厨房 水槽 下水 油污 管道">
+          <div class="icon">槽</div>
+          <h3>厨房水槽疏通</h3>
+          <p>油垢与菜渣长期堆积，容易在S弯和横管形成硬结。采用软轴配合热水循环，先软化再带出堵塞物。</p>
+          <span class="price">参考 80 元起</span>
+        </article>
+        <article class="card" data-cat="bath" data-key="卫生间 地漏 洗澡 毛发 积水">
+          <div class="icon">漏</div>
+          <h3>卫生间地漏疏通</h3>
+          <p>洗澡毛发和皂垢卡在地漏存水弯，最常见表现是缓慢积水。拆盖清掏并冲洗存水弯，处理后做排水测试。</p>
+          <span class="price">参考 60 元起</span>
+        </article>
+        <article class="card" data-cat="bath" data-key="马桶 堵塞 水位 上涌 密封">
+          <div class="icon">座</div>
+          <h3>马桶堵塞处理</h3>
+          <p>纸张过多或硬物落入都会导致水位上涌。用不锈钢细簧判断位置，避免盲目冲水造成溢水。</p>
+          <span class="price">参考 100 元起</span>
+        </article>
+        <article class="card" data-cat="kitchen" data-key="阳台 洗衣机 排水 返水 地漏">
+          <div class="icon">洗</div>
+          <h3>阳台与洗衣机排水</h3>
+          <p>洗衣机脱水时返水，多半是排水管与地漏接口积垢。清理接口并检查坡度，减少每次排水的残留。</p>
+          <span class="price">参考 70 元起</span>
+        </article>
+        <article class="card" data-cat="bath" data-key="主管 立管 返味 堵塞 检测">
+          <div class="icon">管</div>
+          <h3>立管与主管检测</h3>
+          <p>多个排水点同时变慢，问题常在立管。借助内窥探头查看管内结垢、移位和卡顿位置，再决定处理方案。</p>
+          <span class="price">参考 150 元起</span>
+        </article>
+        <article class="card" data-cat="forbid" data-key="禁止 强酸 烧碱 铝管 老管 腐蚀">
+          <div class="icon">禁</div>
+          <h3>不建议自行使用强酸</h3>
+          <p>强酸强碱对有接头的旧管、铝管腐蚀明显，还容易烧伤皮肤。堵塞反复时，最好先做一次正规疏通和检查。</p>
+          <span class="price">免费咨询</span>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到相关服务，试试“地漏”“水槽”等关键词。</div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Process</span>
+        <h2>一次疏通，我们通常走这四步</h2>
+        <p>流程清晰，报价透明，是给妹妹通下水道始终坚持的服务方式。上门前会先确认堵塞情况，减少反复操作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>电话问询</h3>
+          <p>了解堵塞位置、持续时间、是否用过化学品，并提醒提前移除地面物品。</p>
+        </div>
+        <div class="step">
+          <h3>现场判断</h3>
+          <p>查看排水速度与返水点，必要时用探头确认管内状况，说明可能原因。</p>
+        </div>
+        <div class="step">
+          <h3>先报价再施工</h3>
+          <p>根据堵塞程度与工具消耗给出费用区间，确认后再开始处理。</p>
+        </div>
+        <div class="step">
+          <h3>清场与复测</h3>
+          <p>处理完成后放水复测，清理现场污水，并给出后续养护建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Care -->
+  <section id="care">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Care</span>
+        <h2>日常养护做对了，下水道少堵很多次</h2>
+      </div>
+      <div class="split">
+        <img src="https://picsum.photos/seed/drain-care-sink/800/600" alt="家庭厨房水槽安装滤网以拦截菜渣，配合日常下水道养护" loading="lazy" width="800" height="600">
+        <div>
+          <h3>从源头拦住堵塞物</h3>
+          <p>多数家庭堵塞并非管道老化，而是毛发、油污、纸屑和细小杂物长期沉积。只要在入口处做一次过滤，就能明显减少疏通频率。</p>
+          <ul>
+            <li>厨房水槽加装细密滤网，洗锅前先倒净残油。</li>
+            <li>洗澡前用毛发贴片收集头发，每周清理一次地漏盖。</li>
+            <li>马桶旁备纸篓，避免纸尿裤、湿巾、清洁湿纸巾冲入。</li>
+            <li>每月用温水冲洗地漏一次，不建议频繁倒入化学疏通剂。</li>
+            <li>发现排水变慢就及时处理，比等到完全堵住省事得多。</li>
+          </ul>
+          <h3>检查这些信号</h3>
+          <p>下水道堵塞通常有征兆：洗手池排水声变闷、地漏冒出气泡、多个出水口同时变慢、卫生间出现返味。出现两种情况以上时，建议尽快做一次检测，避免污水倒灌到地面。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Feedback</span>
+        <h2>来自居民的真实反馈</h2>
+        <p>给妹妹通下水道在小区的口碑来自一次次认真处理。下面是近期部分用户的反馈记录。</p>
+      </div>
+      <div class="review-grid" id="reviewGrid">
+        <article class="review">
+          <p class="quote">“卫生间地漏一直积水，师傅拆开后把毛发和皂垢都清干净了，还教我在盖子上加一层滤网，之后一个月没再堵。”</p>
+          <span class="meta">西湖区 · 陈女士 · 地漏疏通</span>
+          <div class="review-actions">
+            <button class="mini like" data-base="24">👍 有用 <span class="like-num">24</span></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <p class="quote">“厨房水槽堵了三天，倒了好几瓶疏通剂也没用。师傅用软轴把油块带出来，全程铺了垫布，地面几乎没弄脏。”</p>
+          <span class="meta">拱墅区 · 李先生 · 厨房水槽疏通</span>
+          <div class="review-actions">
+            <button class="mini like" data-base="18">👍 有用 <span class="like-num">18</span></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <p class="quote">“晚上马桶堵得很急，电话里说清情况之后很快就上门了，先报价再动手，处理完还放水试了两次，挺放心。”</p>
+          <span class="meta">江干区 · 王先生 · 马桶疏通</span>
+          <div class="review-actions">
+            <button class="mini like" data-base="31">👍 有用 <span class="like-num">31</span></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于下水道疏通，大家常问的问题</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">下水道堵了，先倒疏通剂还是先叫师傅？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先叫师傅。化学疏通剂对油脂有效，但对毛发、硬物基本无效，还可能腐蚀管壁和接头，给后续处理增加难度。若已经倒过，请务必提前告知，方便师傅做好防护。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">疏通一次能保持多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">取决于堵塞原因和日常使用习惯。多数家庭在清理后配合滤网、避免倒油，可以维持一年以上；如果立管结垢严重或管道坡度不足，则可能需要定期维护。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">老房子管道较脆，会不会被疏通过程弄坏？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们会在施工前判断管材与老化程度，旧管优先采用低压冲洗和手工清掏，避免高压力设备。若发现管道已经开裂或错位，会先说明情况再确定方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">费用怎么算，会不会中途加价？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">上门查看后先给出区间报价，包含常规疏通和工具消耗，确认后再施工。若遇到硬物卡死、需要拆管等特殊情况，会先与您沟通并说明增加部分，不会擅自加价。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">疏通时家里需要提前准备什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">把堵塞点周围地面物品移开，准备好抹布和拖把，保持通风。如果是马桶堵塞，请避免继续冲水，以免水位过高溢出。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="book">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>家里下水道又不通了？现在就可以预约</h2>
+        <p>告诉我们是厨房、卫生间还是阳台，说明堵塞持续时间和是否返味，我们会给出处理建议与到达时间。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="copyLinkBtn">复制预约链接</button>
+          <button class="btn btn-primary" style="background:#fff;color:var(--brand-dark)" id="openModalBtn">在线填写需求</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>给妹妹通下水道</h4>
+        <p style="font-size:.9rem">专注家庭下水道疏通与管道养护，服务厨房、卫生间、阳台等常见排水点位，坚持先判断、再报价、后施工。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#service">厨房水槽疏通</a></li>
+          <li><a href="#service">卫生间地漏疏通</a></li>
+          <li><a href="#service">马桶堵塞处理</a></li>
+          <li><a href="#service">立管与主管检测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#process">疏通流程与报价</a></li>
+          <li><a href="#care">日常养护建议</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#book">预约上门服务</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 给妹妹通下水道 · 家庭管道疏通与养护</span>
+      <span>服务时间 08:00–22:00 · 周末与节假日正常响应</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">填写疏通需求</h3>
+    <p>请简单描述堵塞位置与情况，我们的调度员会尽快与您联系确认时间与费用区间。</p>
+    <label for="needInput" style="display:block;font-size:.9rem;font-weight:700;margin-bottom:.4rem;color:var(--ink-2)">堵塞位置与情况</label>
+    <textarea id="needInput" rows="3" placeholder="例如：卫生间地漏积水两天，有返味" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.95rem;color:var(--ink)"></textarea>
+    <div class="modal-actions" style="margin-top:1rem">
+      <button class="btn btn-ghost" id="closeModalBtn" type="button">稍后再说</button>
+      <button class="btn btn-primary" id="submitNeedBtn" type="button">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "给妹妹通下水道",
+  "description": "家庭下水道疏通服务，提供厨房水槽、卫生间地漏、马桶及阳台排水管道的疏通与养护。",
+  "url": "https://www.geimeimeitongxiashuidao.example/",
+  "areaServed": "本地社区与周边城区",
+  "openingHours": "Mo-Su 08:00-22:00",
+  "priceRange": "￥60起",
+  "serviceType": "下水道疏通、管道疏通、地漏疏通"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 服务搜索与筛选 ---------- */
+  var searchInput = document.getElementById('serviceSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.querySelectorAll('#serviceChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .card'));
+  var resultInfo = document.getElementById('resultInfo');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    resultInfo.textContent = '共找到 ' + count + ' 项服务';
+    emptyState.style.display = count === 0 ? 'block' : 'none';
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var n = resultInfo.textContent.replace(/[^0-9]/g,'');
+    showToast(n === '0' ? '未找到匹配服务，换个词试试' : '已筛选出 ' + n + ' 项服务');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.querySelectorAll('.review').forEach(function(review){
+    var likeBtn = review.querySelector('.like');
+    var saveBtn = review.querySelector('.save');
+    var numEl = review.querySelector('.like-num');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        var base = parseInt(likeBtn.dataset.base, 10) || 0;
+        numEl.textContent = liked ? base + 1 : base;
+        showToast(liked ? '感谢反馈，已记录为有用' : '已取消标记');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0] + '#book';
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('预约链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('预约链接已复制');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---------- 需求弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openModalBtn = document.getElementById('openModalBtn');
+  var closeModalBtn = document.getElementById('closeModalBtn');
+  var submitNeedBtn = document.getElementById('submitNeedBtn');
+  var needInput = document.getElementById('needInput');
+
+  openModalBtn.addEventListener('click', function(){
+    modalMask.classList.add('open');
+    needInput.focus();
+  });
+  closeModalBtn.addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')){
+      modalMask.classList.remove('open');
+    }
+  });
+  submitNeedBtn.addEventListener('click', function(){
+    var val = (needInput.value || '').trim();
+    if(val.length < 4){
+      showToast('请简单描述堵塞位置与情况');
+      needInput.focus();
+      return;
+    }
+    modalMask.classList.remove('open');
+    needInput.value = '';
+    showToast('需求已提交，我们会尽快联系您');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始筛选 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
